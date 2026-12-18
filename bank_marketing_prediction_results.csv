@@ -1,0 +1,11 @@
+age,job,marital,education,default,balance,housing,loan,contact,day,month,campaign,pdays,previous,poutcome,Prediction,Probability YES (%),Interpretation
+40,blue-collar,married,primary,no,640,yes,yes,unknown,8,may,2,-1,0,unknown,no,10.72,Not predicted to subscribe
+44,technician,married,secondary,no,378,yes,no,unknown,30,may,2,-1,0,unknown,no,16.39,Not predicted to subscribe
+31,services,married,secondary,no,356,yes,no,unknown,20,jun,5,-1,0,unknown,no,21.23,Not predicted to subscribe
+36,blue-collar,married,primary,no,655,yes,no,unknown,23,may,4,-1,0,unknown,no,12.97,Not predicted to subscribe
+34,services,single,secondary,no,1921,yes,no,cellular,4,feb,1,-1,0,unknown,yes,53.5,Potentially interested
+41,management,single,secondary,no,1138,no,no,cellular,31,jul,18,-1,0,unknown,no,28.85,Not predicted to subscribe
+43,entrepreneur,married,tertiary,no,2589,no,no,unknown,3,jun,3,-1,0,unknown,no,37.37,Not predicted to subscribe
+64,retired,divorced,primary,no,109,no,no,cellular,23,jun,1,225,2,success,yes,97.19,Potentially interested
+35,admin.,divorced,secondary,no,1803,no,no,cellular,28,jan,2,-1,0,unknown,no,45.62,Not predicted to subscribe
+44,services,divorced,tertiary,no,2279,no,yes,cellular,19,nov,1,146,1,failure,no,43.41,Not predicted to subscribe
